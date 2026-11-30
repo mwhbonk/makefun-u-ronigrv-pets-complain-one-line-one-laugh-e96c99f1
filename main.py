@@ -54,7 +54,7 @@ import os
 import sys
 
 COMPLAINT = (
-    "He bought me a puzzle feeder to 'stimulate' me — I solved it "
+    "He bought me a puzzle feeder to 'stimulate' me \u2014 I solved it "
     "in four minutes, then knocked it off the counter to stimulate him."
 )
 
